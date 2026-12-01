@@ -1,0 +1,24 @@
+# Probado con Python 3.11 (Windows 11 y Colab).
+# Núcleo
+numpy>=2.0,<3
+pandas>=2.2,<3
+scipy>=1.13
+pyarrow>=15
+scikit-learn>=1.6        # sklearn.cluster.HDBSCAN y OneHotEncoder(sparse_output=...)
+joblib>=1.4
+
+# Modelos y selección
+lightgbm>=4.3
+xgboost>=2.0
+lazypredict>=0.4         # API con regressors=/classifiers= por nombre y .models
+optuna>=3.6
+shap>=0.45
+
+# Gráficas
+matplotlib>=3.8
+seaborn>=0.13
+
+# Ejecución de notebooks
+ipykernel>=6.29
+nbconvert>=7.16
+nbclient>=0.10

@@ -1,0 +1,35 @@
+# --- Datos crudos (públicos, pero ~3.5 GB): se descargan del INE, ver README ---
+datos/
+datos conteos censales/
+DatosAbiertos_DECEyEC_ConteosCensales*/
+*.zip
+
+# --- Intermedios regenerables (los crean los notebooks) ---
+checkpoints_parquet/
+artefactos/
+*.parquet
+*.joblib
+
+# --- Secretos y configuración local ---
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+client_secret*.json
+token*.json
+.vscode/
+.idea/
+
+# --- Python / Jupyter ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# --- Sistema ---
+.DS_Store
+Thumbs.db
+desktop.ini

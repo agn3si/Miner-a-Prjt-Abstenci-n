@@ -1,0 +1,48 @@
+{
+  "cortes": [
+    45.79062822757558,
+    52.28036362311034
+  ],
+  "tipo_cortes": "prioridad: rojo = 25% con mayor abstención esperada (>= P75 de la proyección 2027), amarillo = P50-P75, verde < P50",
+  "cortes_historicos_referencia_nivel": [
+    49.086021423339844,
+    57.35163116455078
+  ],
+  "escenarios_nivel_nacional": {
+    "Modelo (deriva aprendida)": 47.83735927723255,
+    "Igual a 2021": 48.14587101413088,
+    "Tendencia de las intermedias 2009–2021": 44.595590208526346
+  },
+  "abstencion_nacional_historica": {
+    "2009": 55.906218758725345,
+    "2012": 37.91964295315969,
+    "2015": 53.01572408650539,
+    "2018": 37.60236226591998,
+    "2021": 48.14587101413088,
+    "2024": 40.22830506960196
+  },
+  "error_nivel_fuera_de_muestra": {
+    "2021": -3.0458636265331873,
+    "2024": 3.16993782478336
+  },
+  "cobertura_p10_p90_una_eleccion": {
+    "P10–P90 · calibra 2021 → evalúa 2024": 0.9340472548019718,
+    "P10–P90 · calibra 2024 → evalúa 2021": 0.6216153750422245,
+    "P10–P90 · calibra 2021 → evalúa 2015*": 0.6896589180968933,
+    "P10–P90 · calibra 2015* → evalúa 2021": 0.8298042562269988
+  },
+  "intervalo_80": {
+    "cuantiles_residuo": "P6–P94",
+    "calibrado_con": "residuos relativos de 2021 (entrenando con 2015) y 2015 (entrenando con 2021)",
+    "cobertura_cruzada_intermedias": {
+      "cobertura_a_en_b": 0.8067926714461583,
+      "cobertura_b_en_a": 0.9006347005173609
+    },
+    "ancho_medio_pp": 28.855234559847503
+  },
+  "abstencion_nacional_2027": 47.83748135980262,
+  "secciones_proyectadas": 62600,
+  "modelo_regresion": "lasso[nivel|edo=no|reg=no|mismo]",
+  "modelo_clasificacion": "ridgeclf[riesgo|edo=no|reg=no|mismo]",
+  "perfiles": "kmeans k=4"
+}
