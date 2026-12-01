@@ -34,7 +34,7 @@ La historia de cada sección explica casi todo. El modelo aporta mejoras pequeñ
 │   ├── 05_modelos_elegidos            reentrenamiento, SHAP, importancia por permutación, errores por segmento
 │   └── 06_resultados_despliegue       proyección 2027, intervalos, semáforo, escenarios, CSV entregables
 ├── entregables_finales_csv/     resultados: proyección por sección, semáforo municipal y distrital, escenarios
-├── reporte.pdf                  reporte final en formato de artículo (CRISP-DM)
+├── Reporte_AbstenciónElectoral_CRISP_DM.pdf                  reporte final en formato de artículo (CRISP-DM)
 ├── requirements.txt
 └── datos/                       (no se versiona) CSV del INE, ver "Datos"
 ```
