@@ -52,7 +52,7 @@ datos/
 └── DatosAbiertos_DECEyEC_ConteosCensales2024/…
 ```
 
-Si los datos están en otro lugar, definan la variable `ABST_RUTA_DATOS`. Los datos no están en el repositorio porque pesan ~3.5 GB. El notebook 01 verifica que el panel coincida con las cifras del reporte de la versión 1 (406,866 registros sección-elección y 375,954 válidos).
+Si los datos están en otro lugar, definan la variable `ABST_RUTA_DATOS`. Los datos no están en el repositorio porque pesan ~3.5 GB. El notebook 01 verifica que el panel coincida con las cifras del reporte (406,866 registros sección-elección y 375,954 válidos).
 
 ## Instalación y ejecución
 
